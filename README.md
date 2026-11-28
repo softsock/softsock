@@ -1,4 +1,4 @@
-**obsessed with** [`VedalAI/neuro-sdk`](https://github.com/VedalAI/neuro-sdk),
+**obsessed with** [`VedalAI/neuro-sdk`](https://github.com/VedalAI/neuro-sdk), [`asgeirtj/system_prompts_leaks`](https://github.com/asgeirtj/system_prompts_leaks)
 ### **`AI / LLM`**
 | Category | Technologies & Skills |
 |:---|:---|
